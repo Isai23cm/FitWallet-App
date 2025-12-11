@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="FitWalletApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:FitWalletApp.MVVM.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Title="FitWalletApp"
+    Shell.CurrentItem="{x:Reference LoginPage}" >
+
+    <ShellContent
+        Title="Login"
+        Shell.FlyoutItemIsVisible="False"
+        Route="login"
+        ContentTemplate="{DataTemplate local:LoginPage}"
+        x:Name="LoginPage" />
+
+    <TabBar Route="home">
+        <ShellContent Title="Inicio" Icon="home.png" ContentTemplate="{DataTemplate local:HomePage}" />
+        <ShellContent Title="Registro" Icon="add.png" ContentTemplate="{DataTemplate local:RegisterPage}" />
+        <ShellContent Title="Metas" Icon="goal.png" ContentTemplate="{DataTemplate local:GoalsPage}" />
+        <ShellContent Title="Reportes" Icon="report.png" ContentTemplate="{DataTemplate local:ReportsPage}" />
+    </TabBar>
+
+
+</Shell>

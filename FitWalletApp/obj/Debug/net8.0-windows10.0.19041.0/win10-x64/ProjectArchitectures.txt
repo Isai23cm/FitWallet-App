@@ -1,0 +1,1 @@
+C:\Users\Nitro\source\repos\FitWalletApp\FitWalletApp\FitWalletApp.csproj;x64

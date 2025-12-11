@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:FitWalletApp.MVVM.ViewModels"
+             xmlns:microcharts="clr-namespace:Microcharts.Maui;assembly=Microcharts.Maui"
+             x:Class="FitWalletApp.MVVM.Views.ReportsPage"
+             Title="ReportsPage">
+    
+
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="30" Padding="20">
+
+            <Label Text="Reportes y Análisis"
+                   FontSize="Large"
+                   FontAttributes="Bold" />
+
+            <Label Text="Visualiza tus patrones de gasto e ingresos (Últimos 6 Meses)"
+                   FontSize="Small"
+                   TextColor="Gray" />
+
+            <Frame HasShadow="True" Padding="10">
+                <microcharts:ChartView Chart="{Binding IncomeExpenseChart}"
+                                       HeightRequest="300" />
+            </Frame>
+
+            <Label Text="Distribución de Gastos por Categoría"
+                   FontSize="Medium"
+                   FontAttributes="Bold"
+                   Margin="0, 10, 0, 0" />
+            <Frame HasShadow="True" Padding="10">
+                <microcharts:ChartView Chart="{Binding CategoryExpenseChart}"
+                                       HeightRequest="300" />
+            </Frame>
+
+            <Label Text="Resumen de Gastos por Categoría"
+                   FontSize="Medium"
+                   FontAttributes="Bold"
+                   Margin="0, 10, 0, 0" />
+
+            <CollectionView ItemsSource="{Binding CategorySummary}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Padding="10" ColumnDefinitions="*, Auto">
+                            <Label Grid.Column="0" Text="{Binding Item1}" FontSize="Medium"/>
+                            <Label Grid.Column="1" Text="{Binding Item2, StringFormat='{0:C}'}" FontSize="Medium" FontAttributes="Bold"/>
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

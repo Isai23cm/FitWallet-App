@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:FitWalletApp.MVVM.ViewModels"
+             xmlns:converters="clr-namespace:FitWalletApp.Converters"
+             x:Class="FitWalletApp.MVVM.Views.GoalsPage"
+             Title="{Binding Title}">
+
+   
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <converters:InverseBoolConverter x:Key="InverseBoolConverter" />
+            <converters:BoolToColorConverter x:Key="BoolToColorConverter" />
+            <converters:BoolToProgressColorConverter x:Key="BoolToProgressColorConverter" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            <Label Text="Progreso de Metas" FontSize="Medium" FontAttributes="Bold" Margin="0, 10, 0, 0" />
+
+            <CollectionView ItemsSource="{Binding Goals}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Padding="15" Margin="0, 0, 0, 15" CornerRadius="10" 
+                               BackgroundColor="{Binding IsCompleted, Converter={StaticResource BoolToColorConverter}}" 
+                               HasShadow="True">
+
+                            <VerticalStackLayout Spacing="5">
+                                <Label Text="{Binding Name}" FontSize="Large" FontAttributes="Bold" />
+
+                                <ProgressBar Progress="{Binding ProgressPercentage}"
+                                             ProgressColor="{Binding IsCompleted, Converter={StaticResource BoolToProgressColorConverter}}" />
+
+                                <Grid ColumnDefinitions="*, Auto" Margin="0, 5, 0, 5">
+                                    <Label Grid.Column="0">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="{Binding CurrentProgress, StringFormat='{0:C0}'}" FontAttributes="Bold"/>
+                                                <Span Text="{Binding TargetAmount, StringFormat=' / {0:C0}'}" TextColor="Gray"/>
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+                                    <Label Grid.Column="1" Text="{Binding ProgressPercentage, StringFormat='{0:P0}'}" TextColor="DarkGray" />
+                                </Grid>
+
+                                <Grid ColumnDefinitions="*, *" RowDefinitions="Auto, Auto">
+                                    <Label Grid.Row="0" Grid.Column="0" Text="Falta ahorrar:" TextColor="DarkGray"/>
+                                    <Label Grid.Row="0" Grid.Column="1" Text="{Binding RemainingAmount, StringFormat='{0:C}'}" FontAttributes="Bold" HorizontalOptions="End"/>
+
+                                    <Label Grid.Row="1" Grid.Column="0" Text="Fecha límite:" TextColor="DarkGray"/>
+                                    <Label Grid.Row="1" Grid.Column="1" Text="{Binding Deadline, StringFormat='{0:dd/MM/yyyy}'}" HorizontalOptions="End"/>
+                                </Grid>
+
+                                <Button Text="$ Agregar Ahorro" 
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:GoalsViewModel}}, Path=ContributeToGoalCommand}"
+                                        CommandParameter="{Binding .}"
+                                        IsEnabled="{Binding IsCompleted, Converter={StaticResource InverseBoolConverter}}"
+                                        BackgroundColor="Green"
+                                        Margin="0, 10, 0, 0" />
+
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

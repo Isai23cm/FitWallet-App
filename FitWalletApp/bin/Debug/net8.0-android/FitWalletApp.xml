@@ -1,0 +1,388 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FitWalletApp</name>
+    </assembly>
+    <members>
+        <member name="T:FitWalletApp.MVVM.ViewModels.BaseViewModel">
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.BaseViewModel.IsBusy">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.BaseViewModel.isBusy"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.BaseViewModel.Title">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.BaseViewModel.title"/>
+        </member>
+        <member name="T:FitWalletApp.MVVM.ViewModels.GoalsViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.Goals">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.GoalsViewModel._goals"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.NewGoalName">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.GoalsViewModel._newGoalName"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.NewGoalTargetAmount">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.GoalsViewModel._newGoalTargetAmount"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.CurrentAvailableBalance">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.GoalsViewModel._currentAvailableBalance"/>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.GoalsViewModel.loadGoalsCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.LoadGoalsCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.LoadGoalsCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.GoalsViewModel.LoadGoalsAsync"/>.</summary>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.GoalsViewModel.contributeToGoalCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.ContributeToGoalCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.ContributeToGoalCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.GoalsViewModel.ContributeToGoal(FitWalletApp.MVVM.Models.Goal)"/>.</summary>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.GoalsViewModel.createNewGoalCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.CreateNewGoalCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.GoalsViewModel.CreateNewGoalCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.GoalsViewModel.CreateNewGoalAsync"/>.</summary>
+        </member>
+        <member name="T:FitWalletApp.MVVM.ViewModels.HomeViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.TotalIncomes">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.HomeViewModel._totalIncomes"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.TotalExpenses">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.HomeViewModel._totalExpenses"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.RecentTransactions">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.HomeViewModel._recentTransactions"/>
+        </member>
+        <member name="M:FitWalletApp.MVVM.ViewModels.HomeViewModel.OnTotalIncomesChanged(System.Decimal)">
+            <summary>Executes the logic for when <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.TotalIncomes"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.TotalIncomes"/> is changed.</remarks>
+        </member>
+        <member name="M:FitWalletApp.MVVM.ViewModels.HomeViewModel.OnTotalExpensesChanged(System.Decimal)">
+            <summary>Executes the logic for when <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.TotalExpenses"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.TotalExpenses"/> is changed.</remarks>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.HomeViewModel.loadDashboardDataCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.LoadDashboardDataCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.LoadDashboardDataCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.HomeViewModel.LoadDashboardDataAsync"/>.</summary>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.HomeViewModel.goToRegisterCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToRegisterCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToRegisterCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToRegister"/>.</summary>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.HomeViewModel.goToGoalsCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToGoalsCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToGoalsCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToGoals"/>.</summary>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.HomeViewModel.goToReportsCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToReportsCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToReportsCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.HomeViewModel.GoToReports"/>.</summary>
+        </member>
+        <member name="T:FitWalletApp.MVVM.ViewModels.LoginViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.LoginViewModel.Email">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.LoginViewModel._email"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.LoginViewModel.Password">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.LoginViewModel._password"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.LoginViewModel.ErrorMessage">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.LoginViewModel._errorMessage"/>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.LoginViewModel.loginUserCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.LoginViewModel.LoginUserCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.LoginViewModel.LoginUserCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.LoginViewModel.LoginUser"/>.</summary>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.LoginViewModel.goToSignUpCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.LoginViewModel.GoToSignUpCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.LoginViewModel.GoToSignUpCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.LoginViewModel.GoToSignUp"/>.</summary>
+        </member>
+        <member name="T:FitWalletApp.MVVM.ViewModels.NewGoalViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.NewGoalViewModel.GoalName">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.NewGoalViewModel._goalName"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.NewGoalViewModel.TargetAmount">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.NewGoalViewModel._targetAmount"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.NewGoalViewModel.Deadline">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.NewGoalViewModel._deadline"/>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.NewGoalViewModel.saveNewGoalCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.NewGoalViewModel.SaveNewGoalCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.NewGoalViewModel.SaveNewGoalCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.NewGoalViewModel.SaveNewGoal"/>.</summary>
+        </member>
+        <member name="T:FitWalletApp.MVVM.ViewModels.RegisterViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.TransactionType">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.RegisterViewModel._transactionType"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.Amount">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.RegisterViewModel._amount"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.Description">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.RegisterViewModel._description"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.SelectedCategory">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.RegisterViewModel._selectedCategory"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.TransactionDate">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.RegisterViewModel._transactionDate"/>
+        </member>
+        <member name="M:FitWalletApp.MVVM.ViewModels.RegisterViewModel.OnTransactionTypeChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.TransactionType"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.TransactionType"/> is changed.</remarks>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.RegisterViewModel.saveTransactionCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.SaveTransactionCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.RegisterViewModel.SaveTransactionCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.RegisterViewModel.SaveTransaction"/>.</summary>
+        </member>
+        <member name="T:FitWalletApp.MVVM.ViewModels.ReportsViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.ReportsViewModel.IncomeExpenseChart">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.ReportsViewModel._incomeExpenseChart"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.ReportsViewModel.CategoryExpenseChart">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.ReportsViewModel._categoryExpenseChart"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.ReportsViewModel.CategorySummary">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.ReportsViewModel._categorySummary"/>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.ReportsViewModel.loadReportsDataCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.ReportsViewModel.LoadReportsDataCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.ReportsViewModel.LoadReportsDataCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.ReportsViewModel.LoadReportsData"/>.</summary>
+        </member>
+        <member name="T:FitWalletApp.MVVM.ViewModels.SignUpViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.Email">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.SignUpViewModel._email"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.Password">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.SignUpViewModel._password"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.ConfirmPassword">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.SignUpViewModel._confirmPassword"/>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.ErrorMessage">
+            <inheritdoc cref="F:FitWalletApp.MVVM.ViewModels.SignUpViewModel._errorMessage"/>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.SignUpViewModel.registerUserCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.RegisterUserCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.RegisterUserCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.SignUpViewModel.RegisterUser"/>.</summary>
+        </member>
+        <member name="F:FitWalletApp.MVVM.ViewModels.SignUpViewModel.goToLoginCommand">
+            <summary>The backing field for <see cref="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.GoToLoginCommand"/>.</summary>
+        </member>
+        <member name="P:FitWalletApp.MVVM.ViewModels.SignUpViewModel.GoToLoginCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FitWalletApp.MVVM.ViewModels.SignUpViewModel.GoToLogin"/>.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsNotBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsNotBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Title">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Title" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Goals">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Goals" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NewGoalName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NewGoalName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NewGoalTargetAmount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NewGoalTargetAmount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CurrentAvailableBalance">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CurrentAvailableBalance" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TotalIncomes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TotalIncomes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TotalExpenses">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TotalExpenses" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.RecentTransactions">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "RecentTransactions" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ErrorMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ErrorMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.GoalName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "GoalName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TargetAmount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TargetAmount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Deadline">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Deadline" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TransactionType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TransactionType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Amount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Amount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Description">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Description" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedCategory">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedCategory" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TransactionDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TransactionDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IncomeExpenseChart">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IncomeExpenseChart" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CategoryExpenseChart">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CategoryExpenseChart" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CategorySummary">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CategorySummary" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ConfirmPassword">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ConfirmPassword" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsNotBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsNotBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Title">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Title" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Goals">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Goals" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NewGoalName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NewGoalName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NewGoalTargetAmount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NewGoalTargetAmount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CurrentAvailableBalance">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CurrentAvailableBalance" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TotalIncomes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TotalIncomes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TotalExpenses">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TotalExpenses" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.RecentTransactions">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "RecentTransactions" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ErrorMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ErrorMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.GoalName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "GoalName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TargetAmount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TargetAmount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Deadline">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Deadline" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TransactionType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TransactionType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Amount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Amount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Description">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Description" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedCategory">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedCategory" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TransactionDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TransactionDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IncomeExpenseChart">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IncomeExpenseChart" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CategoryExpenseChart">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CategoryExpenseChart" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CategorySummary">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CategorySummary" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ConfirmPassword">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ConfirmPassword" generated properties.</summary>
+        </member>
+    </members>
+</doc>

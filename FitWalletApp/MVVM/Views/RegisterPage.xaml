@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FitWalletApp.MVVM.Views.RegisterPage"
+             xmlns:vm="clr-namespace:FitWalletApp.MVVM.ViewModels"
+             xmlns:models="clr-namespace:FitWalletApp.MVVM.Models"
+             xmlns:converters="clr-namespace:FitWalletApp.Converters"  
+             Title="{Binding Title}">
+    
+
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <converters:TypeToBoolConverter x:Key="TypeToBoolConverter" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <Label Text="Registrar Transacción"
+                   FontSize="Large"
+                   FontAttributes="Bold" />
+
+            <Label Text="Agrega un nuevo ingreso o gasto a tu registro financiero"
+                   FontSize="Small"
+                   TextColor="Gray" />
+
+            <Label Text="Tipo de Transacción" FontAttributes="Bold" />
+            <Picker Title="Selecciona tipo"
+                    ItemsSource="{Binding TransactionTypes}"
+                    SelectedItem="{Binding TransactionType}" />
+
+            <Label Text="Monto *" FontAttributes="Bold" />
+            <Entry Placeholder="0.00"
+                   Keyboard="Numeric"
+                   Text="{Binding Amount}" />
+
+            <Label Text="Fecha *" FontAttributes="Bold" />
+            <DatePicker Date="{Binding TransactionDate}" />
+
+            <VerticalStackLayout 
+                IsVisible="{Binding TransactionType, Converter={StaticResource TypeToBoolConverter}}">
+
+                <Label Text="Categoría *" FontAttributes="Bold" />
+                <Picker Title="Selecciona una categoría"
+                        ItemsSource="{Binding ExpenseCategories}"
+                        SelectedItem="{Binding SelectedCategory}" />
+            </VerticalStackLayout>
+
+            <Label Text="Descripción (opcional)" FontAttributes="Bold" />
+            <Entry Placeholder="Ej: Compra en supermercado"
+                   Text="{Binding Description}" />
+
+            <Button Text="Registrar Movimiento"
+                    Command="{Binding SaveTransactionCommand}"
+                    BackgroundColor="DeepPink"
+                    HeightRequest="50"
+                    Margin="0, 20, 0, 0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,555 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\views\\signuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\views\\signuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\views\\newgoalpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\views\\newgoalpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\goalsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\goalsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\newgoalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\newgoalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\converters\\typetoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\converters\\typetoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\converters\\typetocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\converters\\typetocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\models\\goal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\models\\goal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\views\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\views\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\views\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\views\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\views\\goalspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\views\\goalspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\mvvm\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\mvvm\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\services\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\services\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\services\\sqlitedataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\services\\sqlitedataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\services\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\services\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\converters\\repositories\\goalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\converters\\repositories\\goalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\converters\\repositories\\igoalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\converters\\repositories\\igoalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\converters\\booltoprogresscolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\converters\\booltoprogresscolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\converters\\booltocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\converters\\booltocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\converters\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\converters\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|c:\\users\\nitro\\source\\repos\\fitwalletapp\\fitwalletapp\\fitwalletapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{895D9ED6-696F-40FA-A2E5-05EA45468592}|FitWalletApp\\FitWalletApp.csproj|solutionrelative:fitwalletapp\\fitwalletapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MauiProgram.cs",
+              "RelativeToolTip": "FitWalletApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:55:19.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\AppShell.xaml",
+              "RelativeToolTip": "FitWalletApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T19:56:46.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:10:10.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignUpPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\SignUpPage.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Views\\SignUpPage.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\SignUpPage.xaml",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Views\\SignUpPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T22:01:25.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAWwB0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:59:49.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\HomePage.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Views\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\HomePage.xaml",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Views\\HomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T21:17:39.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwCIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T22:08:10.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SignUpViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\SignUpViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\SignUpViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\SignUpViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\SignUpViewModel.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAlwDsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:59:09.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:05:32.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\ReportsViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\ReportsViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\ReportsViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\ReportsViewModel.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAApwFoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:20:34.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NewGoalPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\NewGoalPage.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Views\\NewGoalPage.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\NewGoalPage.xaml",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Views\\NewGoalPage.xaml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T21:02:10.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GoalsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\GoalsViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\GoalsViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\GoalsViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\GoalsViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAjwBQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:25:49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NewGoalViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\NewGoalViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\NewGoalViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\NewGoalViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\NewGoalViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAjwBkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:59:06.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TypeToBoolConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\TypeToBoolConverter.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Converters\\TypeToBoolConverter.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\TypeToBoolConverter.cs",
+              "RelativeToolTip": "FitWalletApp\\Converters\\TypeToBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:03:46.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TypeToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\TypeToColorConverter.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Converters\\TypeToColorConverter.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\TypeToColorConverter.cs",
+              "RelativeToolTip": "FitWalletApp\\Converters\\TypeToColorConverter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:01:49.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Models\\Transaction.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:49:38.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Goal.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Models\\Goal.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Models\\Goal.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Models\\Goal.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Models\\Goal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:50:02.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Views\\ReportsPage.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\ReportsPage.xaml",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Views\\ReportsPage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T20:22:36.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Views\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\RegisterPage.xaml",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Views\\RegisterPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T20:14:05.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GoalsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\GoalsPage.xaml",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\Views\\GoalsPage.xaml",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\Views\\GoalsPage.xaml",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\Views\\GoalsPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T20:27:31.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "FitWalletApp\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:46:53.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Services\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Services\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Services\\TransactionRepository.cs",
+              "RelativeToolTip": "FitWalletApp\\Services\\TransactionRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA3wAEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:12:56.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SQLiteDataService.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Services\\SQLiteDataService.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Services\\SQLiteDataService.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Services\\SQLiteDataService.cs",
+              "RelativeToolTip": "FitWalletApp\\Services\\SQLiteDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:51:46.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Services\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Services\\ITransactionRepository.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Services\\ITransactionRepository.cs",
+              "RelativeToolTip": "FitWalletApp\\Services\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:11:48.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GoalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\Repositories\\GoalRepository.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Converters\\Repositories\\GoalRepository.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\Repositories\\GoalRepository.cs",
+              "RelativeToolTip": "FitWalletApp\\Converters\\Repositories\\GoalRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:41:23.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\AppShell.xaml.cs",
+              "RelativeToolTip": "FitWalletApp\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:57:45.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IGoalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\Repositories\\IGoalRepository.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Converters\\Repositories\\IGoalRepository.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\Repositories\\IGoalRepository.cs",
+              "RelativeToolTip": "FitWalletApp\\Converters\\Repositories\\IGoalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:40:07.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BoolToProgressColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\BoolToProgressColorConverter.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Converters\\BoolToProgressColorConverter.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\BoolToProgressColorConverter.cs",
+              "RelativeToolTip": "FitWalletApp\\Converters\\BoolToProgressColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:35:47.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BoolToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\BoolToColorConverter.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Converters\\BoolToColorConverter.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\BoolToColorConverter.cs",
+              "RelativeToolTip": "FitWalletApp\\Converters\\BoolToColorConverter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:34:12.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "InverseBoolConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\InverseBoolConverter.cs",
+              "RelativeDocumentMoniker": "FitWalletApp\\Converters\\InverseBoolConverter.cs",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\Converters\\InverseBoolConverter.cs",
+              "RelativeToolTip": "FitWalletApp\\Converters\\InverseBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:33:07.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FitWalletApp",
+              "DocumentMoniker": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\FitWalletApp.csproj",
+              "RelativeDocumentMoniker": "FitWalletApp\\FitWalletApp.csproj",
+              "ToolTip": "C:\\Users\\Nitro\\source\\repos\\FitWalletApp\\FitWalletApp\\FitWalletApp.csproj",
+              "RelativeToolTip": "FitWalletApp\\FitWalletApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T20:01:12.698Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

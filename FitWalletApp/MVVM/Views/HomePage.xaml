@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FitWalletApp.MVVM.Views.HomePage"
+                xmlns:vm="clr-namespace:FitWalletApp.MVVM.ViewModels"
+                xmlns:converters="clr-namespace:FitWalletApp.Converters"
+             Title="HomePage">
+   
+
+        <ContentPage.Resources>
+            <ResourceDictionary>
+                <converters:TypeToColorConverter x:Key="TypeToColorConverter" />
+            </ResourceDictionary>
+        </ContentPage.Resources>
+
+        <ScrollView>
+            <VerticalStackLayout Spacing="25" Padding="20">
+
+                <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" 
+                               Color="DeepPink" HorizontalOptions="Center" />
+
+                <Frame HasShadow="True" Padding="20" CornerRadius="10" BackgroundColor="#007AFF">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="Saldo Disponible" TextColor="White" FontSize="Medium"/>
+                        <Label Text="{Binding AvailableBalance, StringFormat='{0:C}'}" 
+                           TextColor="White" FontSize="36" FontAttributes="Bold"/>
+
+                        <Grid ColumnDefinitions="*, *" Margin="0, 10, 0, 0">
+                            <VerticalStackLayout Grid.Column="0">
+                                <Label Text="Ingresos" TextColor="#D1E8FF" FontSize="Small"/>
+                                <Label Text="{Binding TotalIncomes, StringFormat='{0:C}'}" 
+                                   TextColor="#7ED321" FontAttributes="Bold"/>
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout Grid.Column="1">
+                                <Label Text="Gastos" TextColor="#D1E8FF" FontSize="Small"/>
+                                <Label Text="{Binding TotalExpenses, StringFormat='{0:C}'}" 
+                                   TextColor="#FF6347" FontAttributes="Bold"/>
+                            </VerticalStackLayout>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Grid ColumnDefinitions="*, *, *" ColumnSpacing="15">
+                    <Button Grid.Column="0" Text="Registrar" 
+                        Command="{Binding GoToRegisterCommand}" 
+                        BackgroundColor="DeepPink" TextColor="White"/>
+
+                    <Button Grid.Column="1" Text="Metas" 
+                        Command="{Binding GoToGoalsCommand}" 
+                        BackgroundColor="#FF9500" TextColor="White"/>
+
+                    <Button Grid.Column="2" Text="Reportes" 
+                        Command="{Binding GoToReportsCommand}" 
+                        BackgroundColor="#4A90E2" TextColor="White"/>
+                </Grid>
+
+                <Label Text="Movimientos Recientes" FontSize="Medium" FontAttributes="Bold" Margin="0, 10, 0, 0"/>
+
+                <CollectionView ItemsSource="{Binding RecentTransactions}" EmptyView="No hay movimientos recientes. ¡Registra uno!">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="*, Auto" Padding="0, 5">
+                                <VerticalStackLayout Grid.Column="0" Spacing="0">
+                                    <Label Text="{Binding Description}" FontSize="Medium"/>
+                                    <Label Text="{Binding Date, StringFormat='{0:dd MMM yyyy}'}" TextColor="Gray" FontSize="Small"/>
+                                </VerticalStackLayout>
+
+                                <Label Grid.Column="1" 
+                                   Text="{Binding Amount, StringFormat='{0:C}'}" 
+                                   TextColor="{Binding Type, Converter={StaticResource TypeToColorConverter}}" 
+                                   FontAttributes="Bold" 
+                                   FontSize="Medium"
+                                   VerticalOptions="Center"/>
+                            </Grid>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+            </VerticalStackLayout>
+        </ScrollView>
+</ContentPage>

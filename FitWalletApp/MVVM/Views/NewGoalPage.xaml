@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:vm="clr-namespace:FitWalletApp.MVVM.ViewModels"
+             x:Class="FitWalletApp.MVVM.Views.NewGoalPage"
+             Title="NewGoalPage">
+
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30">
+
+            <Label Text="Define tu Objetivo de Ahorro"
+                   FontSize="Large"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Start" />
+
+            <Entry Placeholder="Ej: Fondo de emergencia, Viaje a Europa"
+                   Text="{Binding GoalName}"
+                   FontSize="Medium"
+                   />
+
+            <Entry Placeholder="Cantidad Objetivo (Ej: 5000.00)"
+                   Keyboard="Numeric"
+                   Text="{Binding TargetAmount}"
+                   FontSize="Medium"
+                   />
+
+            <Label Text="Fecha Límite (Opcional)" FontSize="Small" TextColor="Gray"/>
+            <DatePicker Date="{Binding Deadline}" Format="dd/MM/yyyy"/>
+
+            <Button Text="Guardar Meta"
+                    Command="{Binding SaveNewGoalCommand}"
+                    IsEnabled="{Binding IsNotBusy}"
+                    BackgroundColor="#007AFF"
+                    TextColor="White"
+                    HeightRequest="55"
+                    Margin="0, 20, 0, 0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
